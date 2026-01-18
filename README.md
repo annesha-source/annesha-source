@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/annesha-ghosh￾587542334" target="_blank">
+  <a href="https://www.linkedin.com/in/annesha-ghosh-587542334/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin"/>
   </a>
   <a href="https://github.com/annesha-source" target="_blank">
